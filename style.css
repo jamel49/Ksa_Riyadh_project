@@ -1,0 +1,62 @@
+:root { --lavender: #A36AB8; --white: #ffffff; --bg-soft: #fbf9ff; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Arial', sans-serif; background: #fafafa; direction: rtl; line-height: 1.6; overflow-x: hidden; }
+
+/* كود الرسالة الترحيبية */
+.welcome-banner {
+    background: var(--lavender);
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-weight: bold;
+    position: fixed;
+    top: 0; width: 100%;
+    z-index: 9999;
+    transition: 1s ease-out;
+}
+.hidden { opacity: 0; transform: translateY(-50px); pointer-events: none; }
+
+/* باقي الكود الأصلي اللي أعجبك */
+.top-nav { background: white; padding: 15px 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+.nav-flex { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: auto; padding: 0 20px; }
+.logo-ar { font-weight: bold; color: var(--lavender); font-size: 1.4rem; display: block; }
+.logo-en { font-size: 0.8rem; color: #777; letter-spacing: 1px; }
+.openbtn { background: none; border: 2px solid var(--lavender); color: var(--lavender); padding: 5px 15px; border-radius: 5px; cursor: pointer; }
+
+.hero { height: 75vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('ve1.jpg') center/cover; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+.hero h1 { font-size: 3.5rem; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+
+.container { max-width: 1200px; margin: auto; padding: 0 20px; }
+.section-padding { padding: 50px 0; }
+.section-title { text-align: center; color: var(--lavender); margin-bottom: 40px; font-size: 2rem; position: relative; padding-bottom: 10px; }
+.section-title::after { content: ''; width: 60px; height: 3px; background: var(--lavender); position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); }
+
+.city-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+.city-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-decoration: none; color: inherit; transition: 0.3s; }
+.img-wrapper { height: 220px; overflow: hidden; border-bottom: 2px solid var(--lavender); }
+.img-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+.city-info h3 { padding: 15px; text-align: center; }
+
+.reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.review-box { background: #f3ebf7; padding: 30px; border-radius: 20px; border-right: 5px solid var(--lavender); }
+.reviewer { display: block; margin-top: 15px; font-weight: bold; color: var(--lavender); }
+
+.lens-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.lens-img-container { position: relative; border-radius: 15px; overflow: hidden; border: 2px solid var(--lavender); height: 350px; }
+.lens-img-container img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+.lens-img-container:hover img { transform: scale(1.1); }
+.lens-overlay { position: absolute; bottom: 0; width: 100%; background: rgba(163, 106, 184, 0.85); color: white; padding: 10px; text-align: center; font-weight: bold; }
+
+.contact-card { background: white; padding: 40px; border-radius: 25px; border: 1px solid #eee; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+.app-box { margin-top: 30px; background: #f9f9f9; padding: 20px; border-radius: 15px; border: 1px dashed var(--lavender); }
+.btn-primary { display: inline-block; background: var(--lavender); color: white; padding: 12px 30px; border-radius: 50px; text-decoration: none; margin-top: 15px; font-weight: bold; }
+
+.chat-window { position: fixed; bottom: 90px; left: 20px; width: 300px; background: white; border-radius: 20px; display: none; z-index: 2000; box-shadow: 0 10px 40px rgba(0,0,0,0.2); border: 1px solid var(--lavender); overflow: hidden; }
+.chat-content { height: 250px; padding: 20px; overflow-y: auto; color: #222; font-size: 1rem; font-weight: bold; text-align: right; }
+.chat-footer { padding: 10px; display: flex; gap: 5px; background: #f9f9f9; }
+.chat-footer button { flex: 1; padding: 10px; border: none; background: var(--lavender); color: white; border-radius: 8px; cursor: pointer; }
+.chat-trigger { position: fixed; bottom: 20px; left: 20px; background: var(--lavender); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; cursor: pointer; z-index: 2001; }
+
+.main-footer { background: #222; color: white; padding: 40px 0; text-align: center; margin-top: 50px; }
+.sidebar { height: 100%; width: 0; position: fixed; z-index: 3000; top: 0; right: 0; background: var(--lavender); overflow-x: hidden; transition: 0.5s; padding-top: 60px; }
+.sidebar a { padding: 15px 32px; text-decoration: none; font-size: 1.2rem; color: white; display: block; }

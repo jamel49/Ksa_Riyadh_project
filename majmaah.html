@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدينة المجمعة - واحة سدير</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="city-page">
+
+    <nav class="top-nav">
+        <div class="container nav-flex">
+            <a href="index.html" class="back-btn">← العودة للرئيسية</a>
+            <div class="logo-area">
+                <span class="logo-ar">مدينة المجمعة</span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('maj1.jpg'); height: 50vh;">
+        <div class="hero-content">
+            <h1>مدينة المجمعة</h1>
+            <p>“المجمعة… واحة نجد الخضراء، حيث يلتقي التاريخ بالبساطة”</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="section-padding">
+            <div class="review-box" style="border-right: 5px solid var(--lavender); background: white;">
+                <h2 class="section-title" style="text-align: right; font-size: 1.5rem; margin-bottom: 15px;">نبذة عن المجمعة</h2>
+                <p>المجمعة مدينة تقع شمال مدينة الرياض، وتتميز بموقعها الزراعي وواحاتها الخضراء وتاريخها العريق في منطقة نجد، وتُعد قلب إقليم سدير النابض ومركزاً حضارياً يربط بين الماضي والحاضر.</p>
+            </div>
+        </section>
+
+        <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 30px;">
+            <div class="review-box" style="border-right: 5px solid var(--lavender); background: #fdf8ff;">
+                <h3 style="color: var(--lavender); margin-bottom: 10px;">🌤️ حالة الطقس اليوم</h3>
+                <p>درجة الحرارة: <strong>21°C</strong></p>
+                <p>الأجواء: ربيعية جميلة، مناسبة جداً للتنزه في وادي المشقر.</p>
+            </div>
+
+            <div class="review-box" style="border-right: 5px solid #8a4d12; background: #fffdf5;">
+                <h3 style="color: #8a4d12; margin-bottom: 10px;">🇸🇦 يوم التأسيس - 22 فبراير</h3>
+                <p>ثلاثة قرون من العز والفخر، كانت فيها المجمعة شاهدة على تلاحم أبناء نجد وبناء كيان الدولة السعودية الشامخة.</p>
+            </div>
+        </section>
+
+        <section style="margin-bottom: 40px;">
+            <div style="display: flex; align-items: center; background: #333; color: white; border-radius: 10px; overflow: hidden; border: 2px solid var(--lavender);">
+                <div style="background: var(--lavender); padding: 10px 20px; font-weight: bold; white-space: nowrap;">
+                    🔔 أخبار المجمعة
+                </div>
+                <marquee behavior="scroll" direction="right" style="padding: 10px; font-size: 0.95rem;"> 
+                    عاجل: جريان السيول في وادي المشقر يجذب المتنزهين من مختلف المناطق .. 🏛️ البدء بمرحلة ترميم جديدة لبيوت المجمعة التاريخية .
+                </marquee>
+            </div>
+        </section>
+
+        <h2 class="section-title">معرض الصور والمعالم</h2>
+
+        <div class="city-grid">
+            <div class="city-card">
+                <div class="img-wrapper" style="height: 300px; border-bottom: 2px solid var(--lavender);">
+                    <img src="maj2.jpg" alt="وادي المشقر">
+                </div>
+                <div class="city-info" style="text-align: right; padding: 20px;">
+                    <h3 style="color: var(--lavender); margin-bottom: 10px;">وادي المشقر</h3>
+                    <p style="font-size: 0.9rem; color: #555;">لوحة طبيعية ساحرة حيث تجري المياه لترسم قصة أرض خصبة وتاريخ عريق يمتد لأجيال.</p>
+                </div>
+            </div>
+
+            <div class="city-card">
+                <div class="img-wrapper" style="height: 300px; border-bottom: 2px solid var(--lavender);">
+                    <img src="maj3.jpg" alt="المنطقة التاريخية بالمجمعة">
+                </div>
+                <div class="city-info" style="text-align: right; padding: 20px;">
+                    <h3 style="color: var(--lavender); margin-bottom: 10px;">المنطقة التاريخية</h3>
+                    <p style="font-size: 0.9rem; color: #555;">رحلة عبر الزمن بين المباني الطينية القديمة التي تحكي روح نجد الأصيلة وتراث الآباء والأجداد.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="team-section">
+            <h4 style="color: var(--lavender); font-size: 1.3rem;">إعداد الطالبة: تالا الزهراني</h4>
+            <p style="font-size: 0.85rem; opacity: 0.8; margin-top: 8px;">فريق العمل: إسراء منصور | ليان المالكي | مريم | إهداء</p>
+        </div>
+        <p class="copy">© 2026 مشروع التقنية الرقمية- جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

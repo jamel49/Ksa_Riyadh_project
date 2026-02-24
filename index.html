@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اكتشف الرياض | Discover Riyadh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="welcome-msg" class="welcome-banner">
+        <span>في منطقة الرياض، كل خطوة لها معنى..حياك الله 🇸🇦</span>
+    </div>
+
+    <nav class="top-nav">
+        <div class="container nav-flex">
+            <div class="logo-area">
+                <span class="logo-ar">اكتشف الرياض</span>
+                <span class="logo-en">Discover Riyadh</span>
+            </div>
+            <button class="openbtn" onclick="openNav()">☰ القائمة</button>
+        </div>
+    </nav>
+
+    <div id="mySidebar" class="sidebar">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+        <a href="#home">الرئيسية</a>
+        <a href="#about-riyadh">عن المنطقة</a>
+        <a href="#cities">الوجهات</a>
+        <a href="#reviews">آراء الزوار</a>
+        <a href="#lens">عدسة الزوار</a>
+        <a href="#app-section">وين نروح؟</a> <a href="#contact">اتصل بنا</a>
+    </div>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>اكتشف الرياض</h1>
+            <p>حيثُ ولدَ المجْد | Where Glory was Born</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="about-riyadh" class="section-padding">
+            <div class="review-box" style="border-right: 5px solid var(--lavender); background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                <h2 class="section-title" style="text-align: right; margin-bottom: 20px;">عن منطقة الرياض</h2>
+                <p style="line-height: 2; font-size: 1.15rem; color: #333; margin-bottom: 25px;">
+                    منطقة الرياض تمثّل القلب النابض للمملكة العربية السعودية ومركز القرار والتطور فيها. تضم عاصمتها الرياض التي تجمع بين الحضور الحضاري والنمو الاقتصادي، إضافة إلى معالم تاريخية عريقة أبرزها الدرعية التي تعكس عمق الهوية والأصالة، ضمن مسيرة تنموية متسارعة في المملكة العربية السعودية.
+                </p>
+                
+                <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-start;">
+                    <div style="background: #f3ebff; color: var(--lavender); padding: 8px 18px; border-radius: 50px; font-size: 0.95rem; display: flex; align-items: center; gap: 8px; border: 1px solid #e6d5ff; font-weight: 500;">
+                        📍 الموقع: وسط المملكة
+                    </div>
+                    <div style="background: #f3ebff; color: var(--lavender); padding: 8px 18px; border-radius: 50px; font-size: 0.95rem; display: flex; align-items: center; gap: 8px; border: 1px solid #e6d5ff; font-weight: 500;">
+                        🏙️ العاصمة: الرياض
+                    </div>
+                    <div style="background: #f3ebff; color: var(--lavender); padding: 8px 18px; border-radius: 50px; font-size: 0.95rem; display: flex; align-items: center; gap: 8px; border: 1px solid #e6d5ff; font-weight: 500;">
+                        🏛️ العمق: مهد الدولة السعودية
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cities" class="section-padding">
+            <h2 class="section-title">أبرز الوجهات والمعالم</h2>
+            <div class="city-grid">
+                <a href="riyadh.html" class="city-card">
+                    <div class="img-wrapper"><img src="ria1.jpg" alt="الرياض"></div>
+                    <div class="city-info"><h3>مدينة الرياض<br><small>Riyadh City</small></h3></div>
+                </a>
+                <a href="diriyah.html" class="city-card">
+                    <div class="img-wrapper"><img src="d1.jpg" alt="الدرعية"></div>
+                    <div class="city-info"><h3>مدينة الدرعية<br><small>Diriyah City</small></h3></div>
+                </a>
+                <a href="alkharj.html" class="city-card">
+                    <div class="img-wrapper"><img src="kh1.jpg" alt="الخرج"></div>
+                    <div class="city-info"><h3>مدينة الخرج<br><small>Al-Kharj City</small></h3></div>
+                </a>
+                <a href="majmaah.html" class="city-card">
+                    <div class="img-wrapper"><img src="maj1.jpg" alt="المجمعة"></div>
+                    <div class="city-info"><h3>مدينة المجمعة<br><small>Al-Majmaah City</small></h3></div>
+                </a>
+                <a href="quwayiyah.html" class="city-card">
+                    <div class="img-wrapper"><img src="Qu1.jpg" alt="القويعية"></div>
+                    <div class="city-info"><h3>مدينة القويعية<br><small>Al-Quwayiyah City</small></h3></div>
+                </a>
+                <a href="wadi.html" class="city-card">
+                    <div class="img-wrapper"><img src="wd1.jpg" alt="وادي الدواسر"></div>
+                    <div class="city-info"><h3>وادي الدواسر<br><small>Wadi ad-Dawasir</small></h3></div>
+                </a>
+            </div>
+        </section>
+
+        <section id="reviews" class="section-padding">
+            <h2 class="section-title">آراء الزوار</h2>
+            <div class="reviews-grid">
+                <div class="review-box">
+                    <p>"الرياض مدينة عالمية بكل تفاصيلها، فخورين بهذا التطور!"</p>
+                    <span class="reviewer">- نورة الشمري</span>
+                </div>
+                <div class="review-box">
+                    <p>"Amazing experience in Al-Diriyah, highly recommended!"</p>
+                    <span class="reviewer">- James Wilson</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="lens" class="section-padding">
+            <h2 class="section-title">عدسة الزوار | Visitors Lens</h2>
+            <div class="lens-grid">
+                <div class="lens-item">
+                    <div class="lens-img-container">
+                        <img src="d.jpeg" alt="الدرعية">
+                        <div class="lens-overlay">
+                            <span>الدرعية التاريخية</span>
+                            <p style="font-size: 0.8rem; margin-top: 5px;">عدسة: محمد العتيبي</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lens-item">
+                    <div class="lens-img-container">
+                        <img src="ri.jpeg" alt="الرياض">
+                        <div class="lens-overlay">
+                            <span>أبراج المالية</span>
+                            <p style="font-size: 0.8rem; margin-top: 5px;">عدسة: John donald</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="app-section" class="section-padding">
+            <h2 class="section-title">وين نروح؟</h2>
+            <div class="app-box" style="text-align: center; max-width: 700px; margin: 0 auto;">
+                <p><strong>تطبيق AllEvents:</strong> دليلك الشامل لنبض العاصمة! اكتشف كافة فعاليات الرياض في مكان واحد.</p>
+                <a href="https://apps.apple.com/sa/app/allevents-discover-events/id488116646" target="_blank" class="btn-primary">تحميل تطبيق الفعاليات</a>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="contact-card">
+                <h3>خدمة العملاء | Support 📞</h3>
+                <div class="contact-details">
+                    <p>📍 الموقع: منطقة الرياض، السعودية</p>
+                    <p>📱 الهاتف: 966111234567+</p>
+                    <p>✉️ البريد: info@riyadh.sa</p>
+                    <p>طويق - المساعد الذكي🤖</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="chat-box" class="chat-window">
+        <div class="chat-header">مرشد الرياض- طويق </div>
+        <div id="chat-messages" class="chat-content"></div>
+        <div class="chat-footer">
+            <button onclick="botAsk('history')">التاريخ</button>
+            <button onclick="botAsk('modern')">الترفيه</button>
+        </div>
+    </div>
+    <div class="chat-trigger" onclick="toggleChat()">💬</div>
+
+    <footer class="main-footer">
+        <div class="team-section">
+            <h4>فريق العمل</h4>
+            <p>إسراء منصور | تالا الزهراني | ليان المالكي | مريم | إهداء</p>
+        </div>
+        <p class="copy">© 2026 مشروع التقنية الرقمية</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
